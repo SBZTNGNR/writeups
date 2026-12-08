@@ -701,7 +701,7 @@ export PATH=/tmp:$PATH
 /usr/local/bin/net_diag
 ```
 
-![09](images/09.png)![[Pasted image 20261208131150.png|436]]
+![09](images/09.png)
 
 Bandera Root en Pivot:
 ```Text
