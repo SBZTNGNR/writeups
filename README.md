@@ -28,7 +28,7 @@
 | 20. | [Vulnerable2](https://github.com/SBZTNGNR/writeups/tree/363f1ed05dbd008f3c6430ac9143ef4a236fdb7c/whoami-labs.com/%5BWriteup%5D%20Vulnerable2%20-%20Reporte%20de%20Vulnerabilidad)               | Fast CGI/PHP-FPM                                                 |
 | 21. | [BeKeeper](https://github.com/SBZTNGNR/writeups/tree/951109cc0e080c1e73cd28c0bb3e7418223ff9a9/whoami-labs.com/%5BWriteup%5D%20BeKeeper%20-%20Reporte%20de%20Vulnerabilidad)                     | Pass-The-Hash                                                    |
 | 22. | [CamSec](https://github.com/SBZTNGNR/writeups/tree/f3c230511d7e6e7899b504fb3458d3254e11592f/whoami-labs.com/%5BWriteup%5D%20CamSec%20-%20Reporte%20de%20Vulnerabilidad)                         | IoT Firmware Analysis / Command Injection / Privilege Escalation |
-| 23. | [Shadow Pivot](https://github.com/SBZTNGNR/writeups/tree/2e47d733e4b68aa82ebc20363260c15382b4e855/whoami-labs.com/%5BWriteup%5D%20Shadow%20Pivot%20-%20Reporte%20de%20Vulnerabilidad)           | Pivoting / Command Injection / Privilege Escalation              |
+| 23. | [Shadow Pivot]([https://github.com/SBZTNGNR/writeups/tree/2e47d733e4b68aa82ebc20363260c15382b4e855/whoami-labs.com/%5BWriteup%5D%20Shadow%20Pivot%20-%20Reporte%20de%20Vulnerabilidad](https://github.com/SBZTNGNR/writeups/tree/b3b0d33b73a2a6cc726167dbd2e6e8ee7c18ed40/whoami-labs.com/%5BWriteup%5D%20Shadow%20Pivot%20-%20Reporte%20de%20Vulnerabilidad))           | Pivoting / Command Injection / Privilege Escalation              |
 
 ## 🐳 DockerLabs.es
 
