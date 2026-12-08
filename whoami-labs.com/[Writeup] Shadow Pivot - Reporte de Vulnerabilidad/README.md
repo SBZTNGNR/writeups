@@ -1,6 +1,6 @@
 **Dificultad:** Difícil (★★★★★☆☆☆)
 
-**Categoría:** IoT Firmware Analysis / Command Injection / Privilege Escalation
+**Categoría:** Pivoting / Command Injection / Privilege Escalation
 
 **Autor:** SBZTNGNR
 
