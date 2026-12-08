@@ -923,6 +923,7 @@ PivotLabs{l1g0l0_tr4nsp4r3nt_m4st3r_c0r3_p1v0t_2026}
 ![14](images/14.png)
 
 ![15](images/15.png)
+
 *PD: El tiempo total no cuenta ya que la mayoria de mis labs no los hago en una sola sesión*
 
 **Esquema completo de la cadena de pivoting**:
