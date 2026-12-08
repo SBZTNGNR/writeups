@@ -632,7 +632,9 @@ drwxr-xr-x 1 root root 4096 Dec 8 14:50 ..
 ya que no se tenían pistas de como ingresar, se dispuso a crear una entrada mediante *ssh*, creando una llave desde el mismo *Edge*:
 
 <h1 align="center">2.5 Creación de Llave SSH Para el Usuario Secops</h1>
+
 - Verificamos primero con que usuario estamos ejecutando comandos:
+- 
 ```bash
 curl -i -X POST http://172.25.2.20:8000/api/v1/sync/task \
   -H 'X-Cluster-Token: SecOps_Cluster_Auth_Token_9841!' \
